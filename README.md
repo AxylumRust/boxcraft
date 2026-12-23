@@ -383,8 +383,8 @@ and provider-specific parity are still in progress.
 
 ### Remaining work
 
-- First public signed release and nightly installers, and validation of packaged installation,
-  updates and recovery. Packaging entry points, nightly profile isolation and update checks exist.
+- First public stable release, additional nightly installer formats, and validation of packaged
+  installation, updates and recovery. Packaging entry points, nightly profile isolation and update checks exist.
 - Additional hardware and platform qualification: Secure Boot with enrolled keys, TPM state on
   Hyper-V, GPU acceleration, USB/device passthrough, advanced networking and displays.
 - Broader migration for linked disks, snapshot chains and additional disk layouts, plus expanded
